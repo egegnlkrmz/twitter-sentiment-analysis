@@ -28,7 +28,7 @@ def preprocess_text(tweet_text):
     stop_words = set(stopwords.words('english'))
     filtered_tokens = [word.lower() for word in word_tokens if word.isalpha() and word.lower() not in stop_words]
 
-    # Lemmatization
+    #Lemmatization
     lemmatized_tokens = [lemmatizer.lemmatize(word) for word in filtered_tokens]
 
     return lemmatized_tokens
