@@ -24,7 +24,7 @@ def preprocess_text(tweet_text):
     # Tokenize
     word_tokens = word_tokenize(tweet_text)
 
-    # Stopwords (gereksiz kelimeler) ve noktalama işaretlerini çıkar
+    # Stopwordleri  ve noktalama işaretlerini çıkar
     stop_words = set(stopwords.words('english'))
     filtered_tokens = [word.lower() for word in word_tokens if word.isalpha() and word.lower() not in stop_words]
 
